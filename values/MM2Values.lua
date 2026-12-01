@@ -181,7 +181,7 @@ return {
     {"Chroma Fire Cat","","","","Chroma",3},
     {"Chroma Fire Dog","","","","Chroma",3},
     {"Niks Scythe","","","","Ancient",250000000},
-    {"Gingerscope","","","","Ancient",16000},
+    {"Gingerscope","","","","Ancient",16750},
     {"Travelers Axe","","","","Ancient",6600},
     {"Celestial","","","","Ancient",2150},
     {"Vampires Axe","","","","Ancient",1025},
