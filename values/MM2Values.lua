@@ -148,7 +148,7 @@ return {
     {"Chroma Ornament","","","","Chroma",1800},
     {"Chroma Treat","","","","Chroma",1775},
     {"Chroma Sweet","","","","Chroma",1725},
-    {"Chroma Embersickle","","","","Chroma",1700},
+    {"Chroma Embersickle","","","","Chroma",1600},
     {"Chroma Icecream","","","","Chroma",1450},
     {"Chroma Mortal","","","","Chroma",1400},
     {"Chroma Immortal","","","","Chroma",1400},
